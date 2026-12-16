@@ -327,9 +327,9 @@ export function ScrollHeroCanvas() {
             style={{ transform: `scaleX(${Math.max(0.02, hudProgress)})` }}
           />
         </div>
-        <span>
+        {/* <span>
           Frame {String(currentFrame).padStart(3, '0')} / {TOTAL_FRAMES}
-        </span>
+        </span> */}
       </div>
     </section>
   );
