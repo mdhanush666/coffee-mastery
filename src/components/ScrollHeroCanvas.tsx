@@ -175,10 +175,10 @@ export function ScrollHeroCanvas() {
     { scope: sectionRef }
   );
 
-  const currentFrame = Math.min(
-    TOTAL_FRAMES,
-    Math.floor(hudProgress * (TOTAL_FRAMES - 1)) + 1
-  );
+  // const currentFrame = Math.min(
+  //   TOTAL_FRAMES,
+  //   Math.floor(hudProgress * (TOTAL_FRAMES - 1)) + 1
+  // );
 
   const jumpToMenu = () => {
     document.getElementById('menu')?.scrollIntoView({ behavior: 'smooth' });
